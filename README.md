@@ -1,181 +1,162 @@
+# YASASWINI | Fine Jewellery Design Studio
 
-<div align="center">
+### Adorn yourself with stories, crafted in gold and dreams.
 
-# ✨ YASASWINI
-## FINE JEWELLERY DESIGN STUDIO
+A luxury-inspired jewellery design experience combining editorial storytelling, elegant visual design and interactive 3D jewellery exploration.
 
-**Elegance That Speaks. Beauty That Lasts.**
-
-*A Luxury Jewellery Design Experience — Where Creativity Meets Technology.*
-
-<br/>
-
-<img src="src/assets/images/hero-editorial.jpg" width="100%" alt="Yasaswini Fine Jewellery Design Studio"/>
-
-<br/><br/>
-
-<a href="https://yasaswini-jewellery-design-studio.vercel.app">
-  <img src="https://img.shields.io/badge/EXPLORE_LIVE_WEBSITE-C69A68?style=for-the-badge&logoColor=white" alt="Live Website"/>
-</a>
-<a href="https://github.com/yasaswinikaluva-24/Yasaswini-Jewellery-Design-Studio">
-  <img src="https://img.shields.io/badge/SOURCE_CODE-171717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
-</a>
-
-<br/><br/>
-
-![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-3D_Graphics-black?style=flat-square&logo=threedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-</div>
+<p align="center">
+  <a href="https://yasaswini-jewellery-design-studio.vercel.app/">
+    <strong>✦ EXPLORE THE LIVE WEBSITE ✦</strong>
+  </a>
+</p>
 
 ---
 
-## 💎 Project Overview
+## ✨ Project Overview
 
-**Yasaswini Fine Jewellery Design Studio** is a luxury-inspired jewellery portfolio website designed to showcase the elegance of fine jewellery through a sophisticated digital experience.
+**YASASWINI Fine Jewellery Design Studio** is a luxury jewellery portfolio website designed to present fine jewellery through an immersive digital experience.
 
-Inspired by premium jewellery brands, editorial fashion photography, and timeless craftsmanship, the website combines an elegant visual identity with modern web technologies and interactive 3D visualisation.
+Inspired by international luxury jewellery editorials and contemporary Indian royal craftsmanship, the website combines sophisticated typography, curated jewellery photography, cinematic animations and interactive 3D visualisation.
 
-Featuring a deep black and antique-gold aesthetic, immersive jewellery showcases, curated collections, and an interactive 3D Ring Studio, the project transforms a traditional jewellery portfolio into an engaging digital experience.
+The visual identity is built around deep forest green, emerald tones, champagne gold and warm ivory, creating an elegant digital environment that celebrates jewellery, artistry and individuality.
 
-**The vision:** To bring the beauty of jewellery, creativity, and technology together in one elegant digital studio.
+The project aims to bring together **luxury aesthetics, creative storytelling and modern web technology**.
 
-## ✨ Core Features
+## 💎 Key Features
 
 ### 01. Luxury Editorial Homepage
-- Premium full-screen hero presentation.
-- Elegant typography and luxury-inspired layouts.
-- Fashion campaign-style jewellery imagery.
-- Sophisticated black-and-gold visual theme.
-- Engaging navigation and call-to-action elements.
 
-### 02. Jewellery Collections
-Explore dedicated showcases of different jewellery categories.
+- Immersive hero section with premium jewellery campaign imagery.
+- Custom YASASWINI brand mark and wordmark.
+- Elegant typography and editorial composition.
+- Smooth entrance animations and visual transitions.
+- Responsive navigation and call-to-action elements.
 
-- Fine Jewellery Rings
-- Elegant Necklaces
-- Statement Earrings
-- Timeless Bracelets
+### 02. Signature Jewellery Collections
 
-### 03. Fashion & Model Showcase
-- Editorial-style jewellery presentations.
-- Fashion-inspired visual storytelling.
-- Elegant jewellery campaign imagery.
-- Premium product presentation layouts.
+- Signature Rings.
+- Royal Necklaces.
+- Statement Earrings.
+- Timeless Bracelets.
+- Asymmetric editorial image layouts.
+- Curated jewellery presentations.
 
-### 04. Interactive 3D Ring Studio
-A dedicated 3D jewellery experience powered by Three.js.
+### 03. Signature Jewellery Showcase
 
-- Procedurally created 3D ring model.
-- Interactive camera rotation and zoom.
-- Metal finish selection.
-- Gemstone customisation.
+- Premium jewellery campaign presentations.
+- Distinct editorial layouts for featured creations.
+- Visual storytelling through imagery and typography.
+- Interactive links to explore selected designs.
+
+### 04. Interactive 3D Ring Atelier
+
+A signature interactive jewellery experience powered by Three.js.
+
+Features include:
+
+- Procedurally generated 3D Floral Halo Solitaire ring.
+- Interactive rotation and camera controls.
+- Metal finish customisation.
+- Gemstone selection.
+- Multiple lighting environments.
+- Camera presets and zoom controls.
 - Real-time 3D jewellery exploration.
 
-### 05. Creative Concept Gallery
-- Original jewellery concept presentations.
-- Gemstone inspiration.
-- Metal and material studies.
-- Creative design references.
-- Visual moodboard collections.
+### 05. Brand Story
 
-### 06. Designer & Contact Sections
-- Dedicated studio introduction.
-- Design philosophy and creative storytelling.
-- Contact and enquiry presentation.
+- Editorial presentation of the studio's design philosophy.
+- Heritage, craftsmanship and innovation themes.
+- Visual storytelling through curated imagery.
 
-## 💍 Jewellery Collections
+### 06. Royal Bridal Edit
 
-<div align="center">
+- Luxury Indian bridal jewellery campaign presentation.
+- Editorial bridal photography.
+- Refined typography and visual composition.
+- Bespoke-inspired storytelling.
 
-### RINGS
+### 07. Visual Exhibition
 
-<img src="src/assets/images/collection-rings.jpg" width="90%" alt="Fine Jewellery Rings"/>
+- Curated six-plate jewellery exhibition.
+- Asymmetric editorial image composition.
+- Museum-inspired image captions and numbering.
+- Interactive full-image inspection.
+- Previous/next navigation and keyboard controls.
 
-### NECKLACES
+### 08. Bespoke Contact Experience
 
-<img src="src/assets/images/collection-necklaces.jpg" width="90%" alt="Luxury Necklaces"/>
+- Editorial contact presentation.
+- Bespoke jewellery enquiry interface.
+- Email copy interaction.
+- Inquiry composition through the visitor's configured email application.
 
-### EARRINGS
+### 09. Luxury Maison Footer
 
-<img src="src/assets/images/collection-earrings.jpg" width="90%" alt="Statement Earrings"/>
-
-### BRACELETS
-
-<img src="src/assets/images/collection-bracelets.jpg" width="90%" alt="Elegant Bracelets"/>
-
-</div>
-
-## 💫 The 3D Jewellery Experience
-
-The interactive Ring Studio is one of the signature features of the website.
-
-Instead of viewing jewellery as a static image, visitors can explore a three-dimensional ring model through an interactive interface.
-
-<details>
-<summary><strong>Explore the 3D Studio capabilities</strong></summary>
-
-- Three-dimensional ring visualisation.
-- Interactive camera controls.
-- Metal appearance options.
-- Gemstone selection.
-- Detailed model presentation.
-- Real-time interactive exploration.
-
-</details>
+- Custom brand identity and monogram.
+- Curated navigation links.
+- Brand tagline and closing statement.
+- Elegant copyright presentation.
 
 ## 🎨 Design System
 
-The website follows a luxury-inspired visual language built around dark surfaces, refined gold accents, and elegant typography.
+The website follows a luxury editorial design language inspired by fine jewellery, precious gemstones and contemporary royal aesthetics.
 
-| Colour | Hex Code | Usage |
-|---|---|---|
-| Deep Black | `#080704` | Primary background |
-| Dark Brown | `#120D08` | Secondary background |
-| Antique Gold | `#C69A68` | Accent elements |
-| Champagne Gold | `#E5C49A` | Highlights |
-| Ivory | `#F5E8D1` | Primary text |
-| Muted Taupe | `#A69A89` | Secondary text |
+| Colour            | Hex Code  | Purpose                  |
+| ----------------- | --------- | ------------------------ |
+| Deep Forest Green | `#071A14` | Primary brand background |
+| Emerald Green     | `#123A2C` | Secondary brand surfaces |
+| Dark Green        | `#0D261E` | Deep visual accents      |
+| Champagne Gold    | `#C6A16B` | Primary accent           |
+| Soft Gold         | `#E5C99A` | Highlights and details   |
+| Warm Ivory        | `#F4EFE5` | Light surfaces and text  |
+| Muted Beige       | `#BDB19F` | Secondary text           |
 
-**Design Principles**
-- Minimal yet luxurious.
-- Editorial-inspired presentation.
-- Elegant typography.
-- Rich visual contrast.
-- Immersive product storytelling.
-- Consistent visual hierarchy.
+### Typography
+
+- **Cormorant Garamond** – Elegant editorial headings.
+- **Plus Jakarta Sans** – Modern supporting typography.
+- **Pinyon Script** – Refined decorative accents.
+
+### Design Principles
+
+- Luxury editorial composition.
+- Asymmetric image layouts.
+- Refined visual hierarchy.
+- Cinematic transitions.
+- Sophisticated colour contrast.
+- Responsive design.
+- Reduced-motion accessibility.
 
 ## 🛠️ Technology Stack
 
-| Technology | Application |
-|---|---|
-| React.js | Component-based frontend |
-| JavaScript (ES6+) | Application logic |
-| HTML5 | Website structure |
-| CSS3 | Styling and responsive layouts |
-| Three.js | Interactive 3D jewellery |
-| Vite | Development and build tooling |
-| Git & GitHub | Version control |
-| Vercel | Deployment and hosting |
+| Technology        | Application                                |
+| ----------------- | ------------------------------------------ |
+| React.js          | Component-based user interface             |
+| JavaScript (ES6+) | Application logic                          |
+| HTML5             | Website structure                          |
+| CSS3              | Styling, animations and responsive layouts |
+| Three.js          | Interactive 3D jewellery visualisation     |
+| Framer Motion     | Motion and animation                       |
+| Lucide React      | Interface icons                            |
+| Vite              | Development server and production build    |
+| Git & GitHub      | Version control and source hosting         |
+| Vercel            | Deployment and hosting                     |
 
 ## 📁 Project Structure
 
 ```text
 Yasaswini-Jewellery-Design-Studio/
 │
-├── public/
-│
 ├── src/
 │   ├── assets/
 │   │   └── images/
 │   │
 │   ├── components/
-│   │   ├── Navbar.jsx
 │   │   ├── AtelierRing.jsx
+│   │   ├── BrandMark.jsx
 │   │   ├── EditorialModal.jsx
+│   │   ├── MotionPrimitives.jsx
+│   │   ├── Navbar.jsx
 │   │   └── SafeImage.jsx
 │   │
 │   ├── data/
@@ -187,87 +168,103 @@ Yasaswini-Jewellery-Design-Studio/
 │
 ├── index.html
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
 ## 🚀 Getting Started
 
-Run the project locally using the following steps.
+Follow these steps to run the project locally.
 
-**1. Clone the repository**
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/yasaswinikaluva-24/Yasaswini-Jewellery-Design-Studio.git
 ```
 
-**2. Navigate to the project folder**
+### 2. Navigate to the project folder
 
 ```bash
 cd Yasaswini-Jewellery-Design-Studio
 ```
 
-**3. Install dependencies**
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-**4. Start the development server**
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-**5. Open in your browser**
+### 5. Open the website
 
-```text
-http://localhost:5173
-```
+Visit the local development URL displayed in your terminal.
 
-**6. Build for production**
+### 6. Create a production build
 
 ```bash
 npm run build
 ```
 
-## 🌐 Live Website
+### 7. Preview the production build
 
-<div align="center">
+```bash
+npm run preview
+```
 
-### Experience the Studio
+## 📱 Responsive Experience
 
-Explore the collections, discover creative jewellery concepts, and experience interactive 3D jewellery visualisation.
+The website is designed to adapt across desktop, laptop, tablet and mobile devices.
 
-<a href="https://yasaswini-jewellery-design-studio.vercel.app">
-  <img src="https://img.shields.io/badge/✦_VISIT_YASASWINI_STUDIO-Explore_Now-C69A68?style=for-the-badge" alt="Visit Live Website"/>
-</a>
+Responsive quality checks were performed at:
 
-<br/><br/>
+- 1440 × 900
+- 1280 × 800
+- 1024 × 768
+- 768 × 1024
+- 390 × 844
+- 375 × 812
 
-**Live Demo**
+The interface includes responsive navigation, adaptive editorial layouts and mobile-friendly interactions.
 
-https://yasaswini-jewellery-design-studio.vercel.app
+## ♿ Accessibility
 
-**GitHub Repository**
+Accessibility considerations include:
 
-https://github.com/yasaswinikaluva-24/Yasaswini-Jewellery-Design-Studio
+- Visible keyboard focus indicators.
+- Keyboard-accessible navigation and gallery controls.
+- Accessible labels for interactive controls.
+- Alternative text for images.
+- Reduced-motion support.
 
-</div>
+## 🌐 Project Links
+
+| Resource          | Link                                                                  |
+| ----------------- | --------------------------------------------------------------------- |
+| Live Website      | https://yasaswini-jewellery-design-studio.vercel.app/                 |
+| GitHub Repository | https://github.com/yasaswinikaluva-24/Yasaswini-Jewellery-Design-Studio |
+
+## ✦ Project Vision
+
+YASASWINI represents a digital interpretation of fine jewellery artistry, where every creation tells a story.
+
+Through elegant visual storytelling, thoughtful design and interactive technology, the studio explores how traditional jewellery inspiration can meet contemporary digital experiences.
 
 ---
 
-<div align="center">
-
-## ✨ YASASWINI
-
-### FINE JEWELLERY DESIGN STUDIO
-
-*Where timeless elegance meets modern innovation.*
-
-**Elegance. Creativity. Craftsmanship.**
-
-<br/>
-
-⭐ If you appreciate this project, consider giving the repository a star!
-
-</div>
+<p align="center">
+  <strong>YASASWINI</strong><br/>
+  Fine Jewellery Design Studio<br/><br/>
+  <em>Adorn yourself with stories, crafted in gold and dreams.</em><br/><br/>
+  © 2026 YASASWINI Fine Jewellery Design Studio
+</p>
