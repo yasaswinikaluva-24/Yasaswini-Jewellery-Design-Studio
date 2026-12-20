@@ -4,6 +4,7 @@ export default function SafeImage({
   src,
   alt,
   className = '',
+  style,
   fallbackLabel = 'Atelier Visual Study',
   loading = 'lazy'
 }) {
@@ -23,6 +24,7 @@ export default function SafeImage({
       src={src}
       alt={alt}
       className={className}
+      style={style}
       loading={loading}
       onError={() => setFailed(true)}
     />

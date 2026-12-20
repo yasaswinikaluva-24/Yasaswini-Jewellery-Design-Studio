@@ -7,9 +7,9 @@ import { RotateCcw, ZoomIn, ZoomOut, Eye, Sparkles } from 'lucide-react';
 export const METAL_OPTIONS = [
   {
     id: 'champagne-gold',
-    label: '18k Antique Gold',
-    swatch: '#C69A68',
-    color: 0xc69a68,
+    label: '18k Champagne Gold',
+    swatch: '#C6A16B',
+    color: 0xc6a16b,
     metalness: 0.96,
     roughness: 0.14
   },
@@ -118,9 +118,9 @@ export const LIGHTING_MOODS = [
 ];
 
 const CAMERA_PRESETS = [
-  { id: 'atelier', label: '3/4 Atelier', pos: [2.55, 1.95, 3.55], target: [0, 0.28, 0] },
-  { id: 'crown', label: 'Crown View', pos: [0.0, 4.05, 0.72], target: [0, 0.35, 0] },
-  { id: 'profile', label: 'Profile', pos: [4.15, 0.58, 0.18], target: [0, 0.22, 0] }
+  { id: 'atelier', label: '3/4 Atelier', pos: [2.35, 1.78, 3.25], target: [0, 0.3, 0] },
+  { id: 'crown', label: 'Crown View', pos: [0.0, 3.85, 0.68], target: [0, 0.35, 0] },
+  { id: 'profile', label: 'Profile', pos: [3.9, 0.56, 0.16], target: [0, 0.24, 0] }
 ];
 
 /**
@@ -291,8 +291,11 @@ export default function AtelierRing() {
     };
     controls.addEventListener('start', onControlStart);
 
-    // Three-point luxury studio lighting + subtle crown catch-light
-    const ambient = new THREE.AmbientLight(0xfff4e6, 0.42);
+    // Luxury studio multi-point lighting + emerald hemisphere bounce + crown catch-lights
+    const hemiLight = new THREE.HemisphereLight(0xfff6e8, 0x0d261e, 0.65);
+    scene.add(hemiLight);
+
+    const ambient = new THREE.AmbientLight(0xfff4e6, 0.35);
     scene.add(ambient);
 
     const keyLight = new THREE.DirectionalLight(targetMoodRef.current.keyColor, targetMoodRef.current.keyIntensity);
@@ -307,9 +310,13 @@ export default function AtelierRing() {
     rimLight.position.set(0.5, 2.8, -3.5);
     scene.add(rimLight);
 
-    const crownSparkLight = new THREE.PointLight(0xffffff, 4.5, 6);
-    crownSparkLight.position.set(0.9, 2.3, 1.4);
+    const crownSparkLight = new THREE.PointLight(0xffffff, 5.2, 7);
+    crownSparkLight.position.set(0.95, 2.35, 1.45);
     scene.add(crownSparkLight);
+
+    const warmGlintLight = new THREE.PointLight(0xe5c99a, 3.6, 8);
+    warmGlintLight.position.set(-1.35, 1.9, 1.6);
+    scene.add(warmGlintLight);
 
     lightsRef.current = { keyLight, fillLight, rimLight };
 
@@ -318,9 +325,9 @@ export default function AtelierRing() {
       color: targetMetalRef.current.color,
       metalness: targetMetalRef.current.metalness,
       roughness: targetMetalRef.current.roughness,
-      clearcoat: 0.38,
-      clearcoatRoughness: 0.1,
-      envMapIntensity: 1.55
+      clearcoat: 0.48,
+      clearcoatRoughness: 0.08,
+      envMapIntensity: 1.85
     });
     metalMatRef.current = metalMaterial;
 
@@ -331,14 +338,14 @@ export default function AtelierRing() {
       metalness: 0.0,
       roughness: targetStoneRef.current.roughness,
       transmission: targetStoneRef.current.transmission,
-      thickness: 1.2,
+      thickness: 1.25,
       ior: targetStoneRef.current.ior,
       clearcoat: 1.0,
-      clearcoatRoughness: 0.015,
-      iridescence: 0.35,
+      clearcoatRoughness: 0.012,
+      iridescence: 0.42,
       iridescenceIOR: 1.5,
       reflectivity: 1.0,
-      envMapIntensity: 2.35,
+      envMapIntensity: 2.65,
       emissive: targetStoneRef.current.emissive,
       flatShading: true
     });
@@ -347,13 +354,13 @@ export default function AtelierRing() {
     const accentDiamondMaterial = new THREE.MeshPhysicalMaterial({
       color: 0xf7faff,
       metalness: 0.04,
-      roughness: 0.015,
-      transmission: 0.88,
-      thickness: 0.32,
+      roughness: 0.012,
+      transmission: 0.9,
+      thickness: 0.34,
       ior: 2.417,
       clearcoat: 1.0,
-      iridescence: 0.3,
-      envMapIntensity: 2.4,
+      iridescence: 0.35,
+      envMapIntensity: 2.65,
       flatShading: true
     });
 
@@ -444,31 +451,43 @@ export default function AtelierRing() {
       });
     });
 
-    // Subtle dark studio plinth & antique gold hairline ring below
-    const plinthDiscGeo = new THREE.CircleGeometry(1.52, 64);
+    // Dark emerald studio pedestal & concentric champagne gold hairline rings below
+    const plinthDiscGeo = new THREE.CircleGeometry(1.62, 72);
     plinthDiscGeo.rotateX(-Math.PI / 2);
     const plinthDiscMat = new THREE.MeshStandardMaterial({
-      color: 0x120d08,
-      metalness: 0.2,
-      roughness: 0.86,
+      color: 0x091f17,
+      metalness: 0.32,
+      roughness: 0.72,
       transparent: true,
-      opacity: 0.82
+      opacity: 0.9
     });
     const plinthDisc = new THREE.Mesh(plinthDiscGeo, plinthDiscMat);
     plinthDisc.position.y = -1.18;
     scene.add(plinthDisc);
 
-    const plinthRingGeo = new THREE.RingGeometry(1.51, 1.545, 72);
+    const plinthRingGeo = new THREE.RingGeometry(1.605, 1.635, 80);
     plinthRingGeo.rotateX(-Math.PI / 2);
     const plinthRingMat = new THREE.MeshBasicMaterial({
-      color: 0xc69a68,
+      color: 0xc6a16b,
       transparent: true,
-      opacity: 0.28,
+      opacity: 0.42,
       side: THREE.DoubleSide
     });
     const plinthRing = new THREE.Mesh(plinthRingGeo, plinthRingMat);
     plinthRing.position.y = -1.175;
     scene.add(plinthRing);
+
+    const innerPlinthRingGeo = new THREE.RingGeometry(1.06, 1.078, 72);
+    innerPlinthRingGeo.rotateX(-Math.PI / 2);
+    const innerPlinthRingMat = new THREE.MeshBasicMaterial({
+      color: 0xe5c99a,
+      transparent: true,
+      opacity: 0.24,
+      side: THREE.DoubleSide
+    });
+    const innerPlinthRing = new THREE.Mesh(innerPlinthRingGeo, innerPlinthRingMat);
+    innerPlinthRing.position.y = -1.172;
+    scene.add(innerPlinthRing);
 
     ringGroup.rotation.z = -0.05;
 
@@ -636,6 +655,9 @@ export default function AtelierRing() {
 
         <div className={`atelier-canvas-wrap ${selectedMood.backdropClass}`}>
           <div className="atelier-spotlight" aria-hidden="true" />
+          <div className="atelier-orbital-ring" aria-hidden="true" />
+          <span className="atelier-corner-tl" aria-hidden="true" />
+          <span className="atelier-corner-br" aria-hidden="true" />
           {webglError ? (
             <div className="atelier-fallback">
               <p>Interactive WebGL preview is unavailable in this browser context.</p>
@@ -698,8 +720,9 @@ export default function AtelierRing() {
       </div>
 
       <aside className="atelier-controls-panel">
-        <span className="eyebrow-light">DIGITAL CONFIGURATOR · MODEL 001</span>
+        <span className="eyebrow-light">BESPOKE 3D SALON · MODEL 001</span>
         <h3>Floral Halo <em>Solitaire</em></h3>
+        <span className="atelier-script-caption">L&apos;Atelier Numérique</span>
         <p className="atelier-description">
           An interactive 3D ring study exploring cathedral shank curvature, a sixteen-stone pavé halo, and light refraction across faceted crown angles.
         </p>
@@ -773,13 +796,13 @@ export default function AtelierRing() {
             <strong>6-Prong + Halo</strong>
           </div>
           <div>
-            <small>STATUS</small>
-            <strong>Concept Study</strong>
+            <small>EXPERIENCE</small>
+            <strong>Real-Time WebGL</strong>
           </div>
         </div>
 
         <p className="atelier-note">
-          3D concept model created procedurally with Three.js for digital design exploration; not a manufacturing CAD specification.
+          Drag freely to inspect facets, prong geometry, and gemstone fire in real-time Three.js lighting.
         </p>
       </aside>
     </div>
